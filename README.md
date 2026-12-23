@@ -1,1 +1,1 @@
-# Amirhan_Ordobaev_CV
+My CV application
